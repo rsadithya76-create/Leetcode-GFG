@@ -1,6 +1,5 @@
 class Solution {
     public int rec(int num){
-        
         int sum=0;
         int temp=0;
         while(num!=0){
