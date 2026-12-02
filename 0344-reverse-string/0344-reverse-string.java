@@ -1,13 +1,13 @@
 class Solution {
-    
-         static void f(int left,int right,char []s){
-            if(left>=right) return;
-            char temp=s[left];
-            s[left]=s[right];
-            s[right]=temp;
-            f(left+1,right-1,s);
-         }
-         public void reverseString(char[] s) {
-            f(0, s.length - 1, s);
+    public void reverseString(char[] s) {
+        int i=0;
+        int j=s.length-1;
+        while(i<j){
+            char sub=s[i];
+            s[i]=s[j];
+            s[j]=sub;
+            i++;
+            j--;
+        }
     }
 }
